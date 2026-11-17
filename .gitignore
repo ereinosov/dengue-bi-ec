@@ -1,0 +1,25 @@
+# Credenciales y configuración local
+.env
+*.env
+config.local.*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Archivos temporales de LaTeX
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.bcf
+*.run.xml
+*.synctex.gz
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
