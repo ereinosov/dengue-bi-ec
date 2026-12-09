@@ -1,0 +1,19 @@
+# docker-compose.yml - PostgreSQL 16 para el proyecto dengue-bi-ec
+# Uso:  docker compose up -d        (apagar: docker compose down)
+# Crea la base dengue_db y, solo la primera vez, ejecuta bd/sql/02_esquema.sql.
+services:
+  db:
+    image: postgres:16
+    container_name: dengue-pg
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: dengue_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - dengue_data:/var/lib/postgresql/data
+      - ./bd/sql/02_esquema.sql:/docker-entrypoint-initdb.d/02_esquema.sql:ro
+
+volumes:
+  dengue_data:
