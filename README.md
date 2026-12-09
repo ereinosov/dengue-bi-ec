@@ -8,10 +8,10 @@ Sistema que centraliza casos de dengue, clima e intervenciones preventivas por c
 | Carpeta | Contenido | Estado |
 |---|---|---|
 | `bd/sql/` | Scripts SQL: crear base, esquema y prueba de integridad | Listo |
-| `etl/` | Generación de datos, preprocesado y ETL en Python | Pendiente |
-| `datos/` | Archivos CSV y JSON de origen | Pendiente |
+| `etl/` | Generación de datos, preprocesado y ETL en Python | Listo |
+| `datos/` | `crudo/` (CSV), `json/` y `procesado/` (CSV limpios) | Listo |
 | `docs/pfc/` | Contextualización y esquema relacional del proyecto | Listo |
-| `docs/practica-ga/` | ER conceptual, normalización e informe de la práctica | Pendiente |
+| `docs/practica-ga/` | Informe de la Guía 2 (carga, preprocesado y ETL). ER conceptual y normalización | Parcial |
 
 ## Requisitos
 
@@ -29,3 +29,12 @@ Ejecutar en este orden. En DBeaver, cada archivo como script completo (Alt+X) y 
 ## Modelo
 
 Cuatro tablas maestras (`canton`, `entidad_publica`, `clasificacion_caso`, `tipo_intervencion`) y tres transaccionales (`caso_dengue`, `registro_climatico`, `intervencion_preventiva`). El detalle está en `docs/pfc/Dengue_BI_Contexto_y_Esquema_v4.pdf`.
+
+## Generar datos, preprocesar y cargar (Guía 2)
+
+Requiere Python 3 y `pip install -r requirements.txt`. Ejecutar desde la raíz del repo, en este orden:
+
+1. `python etl/generar_datos.py`: genera los datos sintéticos crudos (semilla 42) en `datos/crudo/` y `datos/json/`.
+2. `python etl/preprocesado.py`: limpia los datos y escribe `datos/procesado/` y las tablas/gráficos de `docs/practica-ga/`.
+3. `docker compose up -d`: levanta PostgreSQL 16 (puerto 5432) con la base `dengue_db` y el esquema `dengue`.
+4. `python etl/etl_carga.py`: carga los 7 CSV procesados y verifica con `COUNT(*)`. Pide la clave o la lee de `PGPASSWORD`.
