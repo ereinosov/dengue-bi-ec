@@ -1,0 +1,22 @@
+[
+ {
+  "id_entidad":1,
+  "nombre":"Ministerio de Salud Publica",
+  "nivel":"nacional"
+ },
+ {
+  "id_entidad":2,
+  "nombre":"Direccion Distrital de Salud",
+  "nivel":"distrital"
+ },
+ {
+  "id_entidad":3,
+  "nombre":"GAD Municipal",
+  "nivel":"municipal"
+ },
+ {
+  "id_entidad":4,
+  "nombre":"Cruz Roja Ecuatoriana",
+  "nivel":"municipal"
+ }
+]

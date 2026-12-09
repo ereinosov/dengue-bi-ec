@@ -1,0 +1,14 @@
+[
+ {
+  "id_clasificacion":1,
+  "nombre":"Dengue sin signos de alarma"
+ },
+ {
+  "id_clasificacion":2,
+  "nombre":"Dengue con signos de alarma"
+ },
+ {
+  "id_clasificacion":3,
+  "nombre":"Dengue grave"
+ }
+]

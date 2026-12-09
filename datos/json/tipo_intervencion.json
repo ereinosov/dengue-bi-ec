@@ -1,0 +1,18 @@
+[
+ {
+  "id_tipo":1,
+  "nombre":"Fumigacion"
+ },
+ {
+  "id_tipo":2,
+  "nombre":"Eliminacion de criaderos"
+ },
+ {
+  "id_tipo":3,
+  "nombre":"Campana educativa"
+ },
+ {
+  "id_tipo":4,
+  "nombre":"Visita domiciliaria"
+ }
+]

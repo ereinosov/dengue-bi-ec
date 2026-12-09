@@ -1,0 +1,41 @@
+id_canton,nombre,provincia,poblacion,latitud,longitud
+1,Quevedo,Los Rios,2239110,-2.396459,-79.611179
+2,Guayaquil,Guayas,2249084,0.90777,-80.004199
+3,Manta,Manabi,2376330,-1.932804,-80.453091
+4,Quito,Pichincha,1712743,0.229672,-79.229796
+5,Cuenca,Azuay,130268,-0.758309,-79.315355
+6,Loja,Loja,752180,-2.022254,-79.619535
+7,Machala,El Oro,2254489,-4.427043,-80.457761
+8,Portoviejo,Manabi,1590006,0.68211,-79.903473
+9,Esmeraldas,Esmeraldas,2023274,-1.401915,-78.365974
+10,Ambato,Tungurahua,1156074,-2.380209,-78.129473
+11,Riobamba,Chimborazo,2292355,-4.412186,-78.68212
+12,Ibarra,Imbabura,1259911,-3.230084,-77.721097
+13,Santo Domingo,Santo Domingo de los Tsachilas,298167,-3.17436,-78.546769
+14,Babahoyo,Los Rios,2158242,-0.742051,-77.755121
+15,Milagro,Guayas,349365,-1.145018,-77.949884
+16,Duran,Guayas,807201,0.082572,-79.151648
+17,Daule,Guayas,1390455,-3.546494,-80.21377
+18,Samborondon,Guayas,1786891,-2.349167,-79.387545
+19,Pasaje,El Oro,347069,-3.497702,-78.493476
+20,Santa Rosa,El Oro,1845573,-0.345512,-78.502233
+21,Chone,Manabi,811743,-2.161643,-78.726107
+22,Montecristi,Manabi,123355,-3.356321,-79.675835
+23,Jipijapa,Manabi,1282752,-1.377648,-78.81627
+24,Atacames,Esmeraldas,2301931,-4.327777,-79.351219
+25,Quininde,Esmeraldas,1416025,0.132566,-77.584864
+26,Tena,Napo,1490485,-2.026352,-77.953259
+27,Lago Agrio,Sucumbios,1009436,-2.326674,-78.334811
+28,Francisco de Orellana,Orellana,1327371,0.596624,-79.792045
+29,Zamora,Zamora Chinchipe,937040,-0.500004,-79.731795
+30,Latacunga,Cotopaxi,1568762,-2.704026,-80.378699
+31,Guaranda,Bolivar,2273882,-1.362558,-78.368011
+32,Azogues,Canar,1939486,-1.635412,-80.167328
+33,Tulcan,Carchi,674811,0.786446,-79.18199
+34,Salinas,Santa Elena,547035,0.144936,-79.894842
+35,Santa Elena,Santa Elena,668143,-0.389739,-77.812709
+36,La Libertad,Santa Elena,1520942,-1.531693,-79.073889
+37,Vinces,Los Rios,85725,-1.272869,-78.810173
+38,Ventanas,Los Rios,104654,0.808904,-78.413452
+39,Buena Fe,Los Rios,973277,-1.161312,-80.082006
+40,Naranjal,Guayas,1974354,-2.982004,-78.686748
